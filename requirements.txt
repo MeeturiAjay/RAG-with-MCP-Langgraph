@@ -1,0 +1,10 @@
+langchain
+langchain-text-splitters
+langchain-openai
+mcp
+langchain-mcp-adapters
+dotenv
+fastmcp
+langgraph
+langchain-community
+langgraph-prebuilt
